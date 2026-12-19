@@ -1,0 +1,3 @@
+image:
+  repository: ghcr.io/richardfan1126-sandbox/payments-api
+  tag: initial
